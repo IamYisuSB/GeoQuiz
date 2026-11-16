@@ -1,0 +1,1139 @@
+{
+ "FJI": {
+  "iso2": "fj",
+  "kind": "country",
+  "capital": "Suva"
+ },
+ "TZA": {
+  "iso2": "tz",
+  "kind": "country",
+  "capital": "Dodoma"
+ },
+ "SAH": {
+  "iso2": "eh",
+  "kind": "territory"
+ },
+ "CAN": {
+  "iso2": "ca",
+  "kind": "country",
+  "capital": "Ottawa"
+ },
+ "USA": {
+  "iso2": "us",
+  "kind": "country",
+  "aliases": [
+   "EE. UU.",
+   "EEUU",
+   "USA"
+  ],
+  "capital": "Washington D. C.",
+  "capitalAliases": [
+   "Washington"
+  ]
+ },
+ "KAZ": {
+  "iso2": "kz",
+  "kind": "country",
+  "capital": "Astaná",
+  "capitalAliases": [
+   "Astana",
+   "Nursultán"
+  ]
+ },
+ "UZB": {
+  "iso2": "uz",
+  "kind": "country",
+  "capital": "Taskent",
+  "capitalAliases": [
+   "Tashkent"
+  ]
+ },
+ "PNG": {
+  "iso2": "pg",
+  "kind": "country",
+  "aliases": [
+   "Papúa"
+  ],
+  "capital": "Port Moresby"
+ },
+ "IDN": {
+  "iso2": "id",
+  "kind": "country",
+  "capital": "Yakarta",
+  "capitalAliases": [
+   "Jakarta"
+  ]
+ },
+ "ARG": {
+  "iso2": "ar",
+  "kind": "country",
+  "capital": "Buenos Aires"
+ },
+ "CHL": {
+  "iso2": "cl",
+  "kind": "country",
+  "capital": "Santiago de Chile",
+  "capitalAliases": [
+   "Santiago"
+  ]
+ },
+ "COD": {
+  "iso2": "cd",
+  "kind": "country",
+  "aliases": [
+   "RD Congo",
+   "Congo-Kinsasa"
+  ],
+  "capital": "Kinsasa",
+  "capitalAliases": [
+   "Kinshasa"
+  ]
+ },
+ "SOM": {
+  "iso2": "so",
+  "kind": "country",
+  "capital": "Mogadiscio",
+  "capitalAliases": [
+   "Mogadishu"
+  ]
+ },
+ "KEN": {
+  "iso2": "ke",
+  "kind": "country",
+  "capital": "Nairobi"
+ },
+ "SDN": {
+  "iso2": "sd",
+  "kind": "country",
+  "capital": "Jartum",
+  "capitalAliases": [
+   "Khartoum"
+  ]
+ },
+ "TCD": {
+  "iso2": "td",
+  "kind": "country",
+  "capital": "Yamena",
+  "capitalAliases": [
+   "N'Djamena"
+  ]
+ },
+ "HTI": {
+  "iso2": "ht",
+  "kind": "country",
+  "capital": "Puerto Príncipe",
+  "capitalAliases": [
+   "Port-au-Prince"
+  ]
+ },
+ "DOM": {
+  "iso2": "do",
+  "kind": "country",
+  "aliases": [
+   "Rep. Dominicana"
+  ],
+  "capital": "Santo Domingo"
+ },
+ "RUS": {
+  "iso2": "ru",
+  "kind": "country",
+  "capital": "Moscú"
+ },
+ "BHS": {
+  "iso2": "bs",
+  "kind": "country",
+  "capital": "Nasáu",
+  "capitalAliases": [
+   "Nassau"
+  ]
+ },
+ "FLK": {
+  "iso2": "fk",
+  "kind": "territory"
+ },
+ "NOR": {
+  "iso2": "no",
+  "kind": "country",
+  "capital": "Oslo"
+ },
+ "GRL": {
+  "iso2": "gl",
+  "kind": "territory"
+ },
+ "ATF": {
+  "iso2": "tf",
+  "kind": "hidden"
+ },
+ "TLS": {
+  "iso2": "tl",
+  "kind": "country",
+  "aliases": [
+   "Timor-Leste"
+  ],
+  "capital": "Dili"
+ },
+ "ZAF": {
+  "iso2": "za",
+  "kind": "country",
+  "capital": "Pretoria",
+  "capitalAliases": [
+   "Ciudad del Cabo",
+   "Bloemfontein"
+  ]
+ },
+ "LSO": {
+  "iso2": "ls",
+  "kind": "country",
+  "capital": "Maseru"
+ },
+ "MEX": {
+  "iso2": "mx",
+  "kind": "country",
+  "capital": "Ciudad de México",
+  "capitalAliases": [
+   "México",
+   "CDMX"
+  ]
+ },
+ "URY": {
+  "iso2": "uy",
+  "kind": "country",
+  "capital": "Montevideo"
+ },
+ "BRA": {
+  "iso2": "br",
+  "kind": "country",
+  "capital": "Brasilia"
+ },
+ "BOL": {
+  "iso2": "bo",
+  "kind": "country",
+  "capital": "Sucre",
+  "capitalAliases": [
+   "La Paz"
+  ]
+ },
+ "PER": {
+  "iso2": "pe",
+  "kind": "country",
+  "capital": "Lima"
+ },
+ "COL": {
+  "iso2": "co",
+  "kind": "country",
+  "capital": "Bogotá"
+ },
+ "PAN": {
+  "iso2": "pa",
+  "kind": "country",
+  "capital": "Ciudad de Panamá",
+  "capitalAliases": [
+   "Panamá"
+  ]
+ },
+ "CRI": {
+  "iso2": "cr",
+  "kind": "country",
+  "capital": "San José"
+ },
+ "NIC": {
+  "iso2": "ni",
+  "kind": "country",
+  "capital": "Managua"
+ },
+ "HND": {
+  "iso2": "hn",
+  "kind": "country",
+  "capital": "Tegucigalpa"
+ },
+ "SLV": {
+  "iso2": "sv",
+  "kind": "country",
+  "capital": "San Salvador"
+ },
+ "GTM": {
+  "iso2": "gt",
+  "kind": "country",
+  "capital": "Ciudad de Guatemala",
+  "capitalAliases": [
+   "Guatemala"
+  ]
+ },
+ "BLZ": {
+  "iso2": "bz",
+  "kind": "country",
+  "capital": "Belmopán"
+ },
+ "VEN": {
+  "iso2": "ve",
+  "kind": "country",
+  "capital": "Caracas"
+ },
+ "GUY": {
+  "iso2": "gy",
+  "kind": "country",
+  "capital": "Georgetown"
+ },
+ "SUR": {
+  "iso2": "sr",
+  "kind": "country",
+  "capital": "Paramaribo"
+ },
+ "FRA": {
+  "iso2": "fr",
+  "kind": "country",
+  "capital": "París"
+ },
+ "ECU": {
+  "iso2": "ec",
+  "kind": "country",
+  "capital": "Quito"
+ },
+ "PRI": {
+  "iso2": "pr",
+  "kind": "territory"
+ },
+ "JAM": {
+  "iso2": "jm",
+  "kind": "country",
+  "capital": "Kingston"
+ },
+ "CUB": {
+  "iso2": "cu",
+  "kind": "country",
+  "capital": "La Habana",
+  "capitalAliases": [
+   "Habana"
+  ]
+ },
+ "ZWE": {
+  "iso2": "zw",
+  "kind": "country",
+  "capital": "Harare"
+ },
+ "BWA": {
+  "iso2": "bw",
+  "kind": "country",
+  "capital": "Gaborone"
+ },
+ "NAM": {
+  "iso2": "na",
+  "kind": "country",
+  "capital": "Windhoek"
+ },
+ "SEN": {
+  "iso2": "sn",
+  "kind": "country",
+  "capital": "Dakar"
+ },
+ "MLI": {
+  "iso2": "ml",
+  "kind": "country",
+  "capital": "Bamako"
+ },
+ "MRT": {
+  "iso2": "mr",
+  "kind": "country",
+  "capital": "Nuakchot",
+  "capitalAliases": [
+   "Nouakchott"
+  ]
+ },
+ "BEN": {
+  "iso2": "bj",
+  "kind": "country",
+  "capital": "Porto Novo",
+  "capitalAliases": [
+   "Porto-Novo"
+  ]
+ },
+ "NER": {
+  "iso2": "ne",
+  "kind": "country",
+  "capital": "Niamey"
+ },
+ "NGA": {
+  "iso2": "ng",
+  "kind": "country",
+  "capital": "Abuya",
+  "capitalAliases": [
+   "Abuja"
+  ]
+ },
+ "CMR": {
+  "iso2": "cm",
+  "kind": "country",
+  "capital": "Yaundé",
+  "capitalAliases": [
+   "Yaounde"
+  ]
+ },
+ "TGO": {
+  "iso2": "tg",
+  "kind": "country",
+  "capital": "Lomé"
+ },
+ "GHA": {
+  "iso2": "gh",
+  "kind": "country",
+  "capital": "Acra",
+  "capitalAliases": [
+   "Accra"
+  ]
+ },
+ "CIV": {
+  "iso2": "ci",
+  "kind": "country",
+  "aliases": [
+   "Costa de Marfil"
+  ],
+  "capital": "Yamusukro",
+  "capitalAliases": [
+   "Yamoussoukro"
+  ]
+ },
+ "GIN": {
+  "iso2": "gn",
+  "kind": "country",
+  "capital": "Conakri",
+  "capitalAliases": [
+   "Conakry"
+  ]
+ },
+ "GNB": {
+  "iso2": "gw",
+  "kind": "country",
+  "aliases": [
+   "Guinea Bissau"
+  ],
+  "capital": "Bisáu",
+  "capitalAliases": [
+   "Bissau"
+  ]
+ },
+ "LBR": {
+  "iso2": "lr",
+  "kind": "country",
+  "capital": "Monrovia"
+ },
+ "SLE": {
+  "iso2": "sl",
+  "kind": "country",
+  "capital": "Freetown"
+ },
+ "BFA": {
+  "iso2": "bf",
+  "kind": "country",
+  "capital": "Uagadugú",
+  "capitalAliases": [
+   "Ouagadougou"
+  ]
+ },
+ "CAF": {
+  "iso2": "cf",
+  "kind": "country",
+  "aliases": [
+   "Centroáfrica"
+  ],
+  "capital": "Bangui"
+ },
+ "COG": {
+  "iso2": "cg",
+  "kind": "country",
+  "aliases": [
+   "Congo",
+   "Congo-Brazzaville"
+  ],
+  "capital": "Brazzaville"
+ },
+ "GAB": {
+  "iso2": "ga",
+  "kind": "country",
+  "capital": "Libreville"
+ },
+ "GNQ": {
+  "iso2": "gq",
+  "kind": "country",
+  "capital": "Malabo",
+  "capitalAliases": [
+   "Ciudad de la Paz"
+  ]
+ },
+ "ZMB": {
+  "iso2": "zm",
+  "kind": "country",
+  "capital": "Lusaka"
+ },
+ "MWI": {
+  "iso2": "mw",
+  "kind": "country",
+  "capital": "Lilongüe",
+  "capitalAliases": [
+   "Lilongwe"
+  ]
+ },
+ "MOZ": {
+  "iso2": "mz",
+  "kind": "country",
+  "capital": "Maputo"
+ },
+ "SWZ": {
+  "iso2": "sz",
+  "kind": "country",
+  "name": "Esuatini",
+  "aliases": [
+   "Suazilandia"
+  ],
+  "capital": "Mbabane",
+  "capitalAliases": [
+   "Lobamba"
+  ]
+ },
+ "AGO": {
+  "iso2": "ao",
+  "kind": "country",
+  "capital": "Luanda"
+ },
+ "BDI": {
+  "iso2": "bi",
+  "kind": "country",
+  "capital": "Gitega"
+ },
+ "ISR": {
+  "iso2": "il",
+  "kind": "country"
+ },
+ "LBN": {
+  "iso2": "lb",
+  "kind": "country",
+  "capital": "Beirut"
+ },
+ "MDG": {
+  "iso2": "mg",
+  "kind": "country",
+  "capital": "Antananarivo"
+ },
+ "PSX": {
+  "iso2": "ps",
+  "kind": "country"
+ },
+ "GMB": {
+  "iso2": "gm",
+  "kind": "country",
+  "capital": "Banjul"
+ },
+ "TUN": {
+  "iso2": "tn",
+  "kind": "country",
+  "capital": "Túnez"
+ },
+ "DZA": {
+  "iso2": "dz",
+  "kind": "country",
+  "capital": "Argel"
+ },
+ "JOR": {
+  "iso2": "jo",
+  "kind": "country",
+  "capital": "Amán"
+ },
+ "ARE": {
+  "iso2": "ae",
+  "kind": "country",
+  "aliases": [
+   "Emiratos"
+  ],
+  "capital": "Abu Dabi",
+  "capitalAliases": [
+   "Abu Dhabi"
+  ]
+ },
+ "QAT": {
+  "iso2": "qa",
+  "kind": "country",
+  "capital": "Doha"
+ },
+ "KWT": {
+  "iso2": "kw",
+  "kind": "country",
+  "capital": "Kuwait",
+  "capitalAliases": [
+   "Ciudad de Kuwait"
+  ]
+ },
+ "IRQ": {
+  "iso2": "iq",
+  "kind": "country",
+  "capital": "Bagdad"
+ },
+ "OMN": {
+  "iso2": "om",
+  "kind": "country",
+  "capital": "Mascate",
+  "capitalAliases": [
+   "Muscat"
+  ]
+ },
+ "VUT": {
+  "iso2": "vu",
+  "kind": "country",
+  "capital": "Port Vila"
+ },
+ "KHM": {
+  "iso2": "kh",
+  "kind": "country",
+  "capital": "Nom Pen",
+  "capitalAliases": [
+   "Phnom Penh"
+  ]
+ },
+ "THA": {
+  "iso2": "th",
+  "kind": "country",
+  "capital": "Bangkok"
+ },
+ "LAO": {
+  "iso2": "la",
+  "kind": "country",
+  "capital": "Vientián",
+  "capitalAliases": [
+   "Vientiane"
+  ]
+ },
+ "MMR": {
+  "iso2": "mm",
+  "kind": "country",
+  "name": "Myanmar",
+  "aliases": [
+   "Birmania"
+  ],
+  "capital": "Naipyidó",
+  "capitalAliases": [
+   "Naypyidaw"
+  ]
+ },
+ "VNM": {
+  "iso2": "vn",
+  "kind": "country",
+  "capital": "Hanói"
+ },
+ "PRK": {
+  "iso2": "kp",
+  "kind": "country",
+  "capital": "Pionyang",
+  "capitalAliases": [
+   "Pyongyang"
+  ]
+ },
+ "KOR": {
+  "iso2": "kr",
+  "kind": "country",
+  "aliases": [
+   "Corea"
+  ],
+  "capital": "Seúl"
+ },
+ "MNG": {
+  "iso2": "mn",
+  "kind": "country",
+  "capital": "Ulán Bator",
+  "capitalAliases": [
+   "Ulaanbaatar"
+  ]
+ },
+ "IND": {
+  "iso2": "in",
+  "kind": "country",
+  "capital": "Nueva Delhi",
+  "capitalAliases": [
+   "Delhi"
+  ]
+ },
+ "BGD": {
+  "iso2": "bd",
+  "kind": "country",
+  "name": "Bangladés",
+  "aliases": [
+   "Bangladesh"
+  ],
+  "capital": "Daca",
+  "capitalAliases": [
+   "Dhaka"
+  ]
+ },
+ "BTN": {
+  "iso2": "bt",
+  "kind": "country",
+  "capital": "Timbu",
+  "capitalAliases": [
+   "Thimphu"
+  ]
+ },
+ "NPL": {
+  "iso2": "np",
+  "kind": "country",
+  "capital": "Katmandú"
+ },
+ "PAK": {
+  "iso2": "pk",
+  "kind": "country",
+  "capital": "Islamabad"
+ },
+ "AFG": {
+  "iso2": "af",
+  "kind": "country",
+  "capital": "Kabul"
+ },
+ "TJK": {
+  "iso2": "tj",
+  "kind": "country",
+  "capital": "Dusambé",
+  "capitalAliases": [
+   "Dushanbe"
+  ]
+ },
+ "KGZ": {
+  "iso2": "kg",
+  "kind": "country",
+  "capital": "Biskek",
+  "capitalAliases": [
+   "Bishkek"
+  ]
+ },
+ "TKM": {
+  "iso2": "tm",
+  "kind": "country",
+  "capital": "Asjabad",
+  "capitalAliases": [
+   "Ashgabat"
+  ]
+ },
+ "IRN": {
+  "iso2": "ir",
+  "kind": "country",
+  "capital": "Teherán"
+ },
+ "SYR": {
+  "iso2": "sy",
+  "kind": "country",
+  "capital": "Damasco"
+ },
+ "ARM": {
+  "iso2": "am",
+  "kind": "country",
+  "capital": "Ereván",
+  "capitalAliases": [
+   "Yerevan"
+  ]
+ },
+ "SWE": {
+  "iso2": "se",
+  "kind": "country",
+  "capital": "Estocolmo"
+ },
+ "BLR": {
+  "iso2": "by",
+  "kind": "country",
+  "aliases": [
+   "Belarús"
+  ],
+  "capital": "Minsk"
+ },
+ "UKR": {
+  "iso2": "ua",
+  "kind": "country",
+  "capital": "Kiev",
+  "capitalAliases": [
+   "Kyiv"
+  ]
+ },
+ "POL": {
+  "iso2": "pl",
+  "kind": "country",
+  "capital": "Varsovia"
+ },
+ "AUT": {
+  "iso2": "at",
+  "kind": "country",
+  "capital": "Viena"
+ },
+ "HUN": {
+  "iso2": "hu",
+  "kind": "country",
+  "capital": "Budapest"
+ },
+ "MDA": {
+  "iso2": "md",
+  "kind": "country",
+  "capital": "Chisináu",
+  "capitalAliases": [
+   "Chisinau"
+  ]
+ },
+ "ROU": {
+  "iso2": "ro",
+  "kind": "country",
+  "name": "Rumanía",
+  "aliases": [
+   "Rumania"
+  ],
+  "capital": "Bucarest"
+ },
+ "LTU": {
+  "iso2": "lt",
+  "kind": "country",
+  "capital": "Vilna",
+  "capitalAliases": [
+   "Vilnius"
+  ]
+ },
+ "LVA": {
+  "iso2": "lv",
+  "kind": "country",
+  "capital": "Riga"
+ },
+ "EST": {
+  "iso2": "ee",
+  "kind": "country",
+  "capital": "Tallin",
+  "capitalAliases": [
+   "Tallinn"
+  ]
+ },
+ "DEU": {
+  "iso2": "de",
+  "kind": "country",
+  "capital": "Berlín"
+ },
+ "BGR": {
+  "iso2": "bg",
+  "kind": "country",
+  "capital": "Sofía"
+ },
+ "GRC": {
+  "iso2": "gr",
+  "kind": "country",
+  "capital": "Atenas"
+ },
+ "TUR": {
+  "iso2": "tr",
+  "kind": "country",
+  "capital": "Ankara"
+ },
+ "ALB": {
+  "iso2": "al",
+  "kind": "country",
+  "capital": "Tirana"
+ },
+ "HRV": {
+  "iso2": "hr",
+  "kind": "country",
+  "capital": "Zagreb"
+ },
+ "CHE": {
+  "iso2": "ch",
+  "kind": "country",
+  "capital": "Berna"
+ },
+ "LUX": {
+  "iso2": "lu",
+  "kind": "country",
+  "capital": "Luxemburgo"
+ },
+ "BEL": {
+  "iso2": "be",
+  "kind": "country",
+  "capital": "Bruselas"
+ },
+ "NLD": {
+  "iso2": "nl",
+  "kind": "country",
+  "aliases": [
+   "Holanda"
+  ],
+  "capital": "Ámsterdam"
+ },
+ "PRT": {
+  "iso2": "pt",
+  "kind": "country",
+  "capital": "Lisboa"
+ },
+ "ESP": {
+  "iso2": "es",
+  "kind": "country",
+  "capital": "Madrid"
+ },
+ "IRL": {
+  "iso2": "ie",
+  "kind": "country",
+  "capital": "Dublín"
+ },
+ "NCL": {
+  "iso2": "nc",
+  "kind": "territory"
+ },
+ "SLB": {
+  "iso2": "sb",
+  "kind": "country",
+  "capital": "Honiara"
+ },
+ "NZL": {
+  "iso2": "nz",
+  "kind": "country",
+  "capital": "Wellington"
+ },
+ "AUS": {
+  "iso2": "au",
+  "kind": "country",
+  "capital": "Canberra"
+ },
+ "LKA": {
+  "iso2": "lk",
+  "kind": "country",
+  "capital": "Sri Jayawardenepura Kotte",
+  "capitalAliases": [
+   "Colombo",
+   "Kotte"
+  ]
+ },
+ "CHN": {
+  "iso2": "cn",
+  "kind": "country",
+  "capital": "Pekín",
+  "capitalAliases": [
+   "Beijing"
+  ]
+ },
+ "TWN": {
+  "iso2": "tw",
+  "kind": "country",
+  "name": "Taiwán",
+  "capital": "Taipéi"
+ },
+ "ITA": {
+  "iso2": "it",
+  "kind": "country",
+  "capital": "Roma"
+ },
+ "DNK": {
+  "iso2": "dk",
+  "kind": "country",
+  "capital": "Copenhague"
+ },
+ "GBR": {
+  "iso2": "gb",
+  "kind": "country",
+  "aliases": [
+   "Gran Bretaña",
+   "UK"
+  ],
+  "capital": "Londres"
+ },
+ "ISL": {
+  "iso2": "is",
+  "kind": "country",
+  "capital": "Reikiavik",
+  "capitalAliases": [
+   "Reykjavík"
+  ]
+ },
+ "AZE": {
+  "iso2": "az",
+  "kind": "country",
+  "capital": "Bakú"
+ },
+ "GEO": {
+  "iso2": "ge",
+  "kind": "country",
+  "capital": "Tiflis",
+  "capitalAliases": [
+   "Tbilisi"
+  ]
+ },
+ "PHL": {
+  "iso2": "ph",
+  "kind": "country",
+  "capital": "Manila"
+ },
+ "MYS": {
+  "iso2": "my",
+  "kind": "country",
+  "capital": "Kuala Lumpur"
+ },
+ "BRN": {
+  "iso2": "bn",
+  "kind": "country",
+  "capital": "Bandar Seri Begawan"
+ },
+ "SVN": {
+  "iso2": "si",
+  "kind": "country",
+  "capital": "Liubliana",
+  "capitalAliases": [
+   "Ljubljana"
+  ]
+ },
+ "FIN": {
+  "iso2": "fi",
+  "kind": "country",
+  "capital": "Helsinki"
+ },
+ "SVK": {
+  "iso2": "sk",
+  "kind": "country",
+  "capital": "Bratislava"
+ },
+ "CZE": {
+  "iso2": "cz",
+  "kind": "country",
+  "aliases": [
+   "Chequia"
+  ],
+  "capital": "Praga"
+ },
+ "ERI": {
+  "iso2": "er",
+  "kind": "country",
+  "capital": "Asmara"
+ },
+ "JPN": {
+  "iso2": "jp",
+  "kind": "country",
+  "capital": "Tokio"
+ },
+ "PRY": {
+  "iso2": "py",
+  "kind": "country",
+  "capital": "Asunción"
+ },
+ "YEM": {
+  "iso2": "ye",
+  "kind": "country",
+  "capital": "Saná",
+  "capitalAliases": [
+   "Sanaa"
+  ]
+ },
+ "SAU": {
+  "iso2": "sa",
+  "kind": "country",
+  "aliases": [
+   "Arabia Saudí"
+  ],
+  "capital": "Riad",
+  "capitalAliases": [
+   "Riyad"
+  ]
+ },
+ "ATA": {
+  "iso2": "aq",
+  "kind": "hidden"
+ },
+ "CYN": {
+  "iso2": null,
+  "kind": "hidden"
+ },
+ "CYP": {
+  "iso2": "cy",
+  "kind": "country",
+  "capital": "Nicosia"
+ },
+ "MAR": {
+  "iso2": "ma",
+  "kind": "country",
+  "capital": "Rabat"
+ },
+ "EGY": {
+  "iso2": "eg",
+  "kind": "country",
+  "capital": "El Cairo",
+  "capitalAliases": [
+   "Cairo"
+  ]
+ },
+ "LBY": {
+  "iso2": "ly",
+  "kind": "country",
+  "capital": "Trípoli"
+ },
+ "ETH": {
+  "iso2": "et",
+  "kind": "country",
+  "capital": "Adís Abeba",
+  "capitalAliases": [
+   "Addis Abeba"
+  ]
+ },
+ "DJI": {
+  "iso2": "dj",
+  "kind": "country",
+  "capital": "Yibuti"
+ },
+ "SOL": {
+  "iso2": null,
+  "kind": "hidden"
+ },
+ "UGA": {
+  "iso2": "ug",
+  "kind": "country",
+  "capital": "Kampala"
+ },
+ "RWA": {
+  "iso2": "rw",
+  "kind": "country",
+  "capital": "Kigali"
+ },
+ "BIH": {
+  "iso2": "ba",
+  "kind": "country",
+  "aliases": [
+   "Bosnia"
+  ],
+  "capital": "Sarajevo"
+ },
+ "MKD": {
+  "iso2": "mk",
+  "kind": "country",
+  "aliases": [
+   "Macedonia"
+  ],
+  "capital": "Skopie",
+  "capitalAliases": [
+   "Skopje"
+  ]
+ },
+ "SRB": {
+  "iso2": "rs",
+  "kind": "country",
+  "capital": "Belgrado"
+ },
+ "MNE": {
+  "iso2": "me",
+  "kind": "country",
+  "capital": "Podgorica"
+ },
+ "KOS": {
+  "iso2": "xk",
+  "kind": "country",
+  "capital": "Pristina"
+ },
+ "TTO": {
+  "iso2": "tt",
+  "kind": "country",
+  "aliases": [
+   "Trinidad"
+  ],
+  "capital": "Puerto España",
+  "capitalAliases": [
+   "Port of Spain"
+  ]
+ },
+ "SDS": {
+  "iso2": "ss",
+  "kind": "country",
+  "capital": "Yuba",
+  "capitalAliases": [
+   "Juba"
+  ]
+ }
+}

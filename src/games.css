@@ -1,0 +1,499 @@
+/* =====================================================================
+   Fase 8: minijuegos (Rescate de Animales, Mensajero del Mundo, Detective Geográfico)
+   Reutilizan el panel y los estilos del Quiz (.quiz-panel, .quiz-prompt, .quiz-dots…).
+   ===================================================================== */
+
+.game-panel {
+  max-height: calc(100% - 100px);
+  overflow-y: auto;
+}
+
+.game-panel p {
+  margin: 6px 0;
+}
+
+.game-emoji {
+  font-size: 54px;
+  line-height: 1.1;
+}
+
+.game-intro p {
+  font-size: 17px;
+  line-height: 1.35;
+}
+
+.game-intro .big-btn {
+  margin-top: 12px;
+}
+
+/* Fila de "país elegido + volar" */
+.pick-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  margin-top: 8px;
+}
+
+.pick-name {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.pick-row .pick-go {
+  width: auto;
+  margin-top: 0;
+}
+
+/* Contadores (tiempo, puntos, racha, combustible) */
+.hud-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.hud-chip {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #f4efe6;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.hud-chip.hot {
+  background: #ffe1c2;
+  color: #b4540a;
+}
+
+/* ---------- Rescate de Animales ---------- */
+.game-animal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 6px;
+  text-align: left;
+}
+
+.game-clue {
+  margin: 2px 0 0;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.game-hints {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.game-hints:empty {
+  display: none;
+}
+
+.game-hints li {
+  padding: 7px 12px;
+  background: #eef7ff;
+  border-radius: 14px;
+  font-size: 16px;
+}
+
+.game-fact {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 16px;
+  color: var(--ink-soft);
+}
+
+.quiz-feedback .star {
+  font-size: 16px;
+}
+
+.biome-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 12px;
+  margin: 10px 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.biome-legend i {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 5px;
+  border: 1px solid rgba(59, 51, 85, 0.15);
+  border-radius: 4px;
+  vertical-align: -2px;
+}
+
+/* ---------- Mensajero del Mundo ---------- */
+.courier-target {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  text-align: left;
+}
+
+.courier-flag {
+  width: 84px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+
+.courier-target .quiz-prompt {
+  margin: 0;
+}
+
+.shop {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 12px 0 4px;
+  text-align: left;
+}
+
+.shop-coins {
+  text-align: center;
+  font-size: 16px;
+}
+
+.shop-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  background: #f7f3ec;
+  border-radius: 16px;
+}
+
+.shop-icon {
+  font-size: 28px;
+}
+
+.shop-text {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  line-height: 1.25;
+}
+
+.shop-text small {
+  color: var(--ink-soft);
+}
+
+.shop-item .small-btn {
+  margin-top: 0;
+  white-space: nowrap;
+}
+
+.shop-max {
+  font-size: 13px;
+  font-weight: 700;
+  color: #4fb06a;
+}
+
+/* ---------- Detective Geográfico ---------- */
+.game-clues {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 8px 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.game-clues li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 8px 12px;
+  background: #fff6e0;
+  border-radius: 14px;
+  font-size: 17px;
+  line-height: 1.3;
+}
+
+.clue-who {
+  flex: none;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.clue-flag {
+  display: block;
+  width: 72px;
+  margin-top: 6px;
+  border-radius: 6px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+}
+
+.game-panel > .small-btn {
+  margin-top: 2px;
+}
+
+@media (max-width: 700px) {
+  .game-emoji {
+    font-size: 40px;
+  }
+  .game-clue {
+    font-size: 17px;
+  }
+  .game-clues li,
+  .game-hints li {
+    font-size: 15px;
+  }
+  .game-intro p {
+    font-size: 15px;
+  }
+  .courier-flag {
+    width: 64px;
+  }
+  .pick-name {
+    font-size: 17px;
+  }
+}
+
+/* =====================================================================
+   Fase 9: desafío diario, En familia y modo profesor
+   ===================================================================== */
+
+.daily-squares {
+  font-size: 26px;
+  letter-spacing: 3px;
+}
+
+/* ---------- En familia ---------- */
+.party-players {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.party-player {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.party-player .text-input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 14px;
+  font-size: 17px;
+}
+
+.party-player .icon-btn,
+.party-players .small-btn {
+  margin-top: 0;
+}
+
+.party-options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 14px;
+  font-size: 15px;
+  color: var(--ink-soft);
+}
+
+.party-options select {
+  margin-left: 4px;
+  padding: 6px 8px;
+  border: 2px solid #ece5d8;
+  border-radius: 12px;
+  background: #fff;
+  font: inherit;
+  color: var(--ink);
+}
+
+.party-scores {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.party-score {
+  padding: 4px 12px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background: #f4efe6;
+  font-size: 15px;
+}
+
+.party-score.now {
+  border-color: var(--accent);
+  background: #fff4dc;
+}
+
+.party-ranking {
+  margin: 10px 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.party-ranking li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 14px;
+  margin-bottom: 6px;
+  border-radius: 14px;
+  background: #f7f3ec;
+  font-size: 18px;
+}
+
+.party-ranking li:first-child {
+  background: #fff1c9;
+  font-weight: 700;
+}
+
+/* ---------- Modo profesor ---------- */
+#teacher-root.screen {
+  position: fixed;
+  inset: 0;
+  z-index: 21;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+  overflow-y: auto;
+  background: rgba(169, 220, 255, 0.45);
+  backdrop-filter: blur(3px);
+}
+
+.teacher-card {
+  width: 820px;
+}
+
+.teacher-form textarea.text-input {
+  resize: vertical;
+  font-size: 17px;
+}
+
+.teacher-form .field-label {
+  margin: 12px 0 5px;
+  font-size: 15px;
+}
+
+.teacher-form .text-input {
+  padding: 9px 14px;
+  font-size: 16px;
+}
+
+.teacher-row {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 12px;
+}
+
+.teacher-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.teacher-actions .big-btn {
+  width: auto;
+  margin-top: 0;
+}
+
+.teacher-actions .small-btn {
+  margin-top: 0;
+}
+
+.teacher-msg {
+  min-height: 22px;
+  margin: 8px 0 0;
+  font-weight: 600;
+  color: #c0473a;
+}
+
+.teacher-only {
+  margin: 0 0 10px;
+  color: #3b3355;
+}
+
+.teacher-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.teacher-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 16px;
+  background: #f7f3ec;
+}
+
+.teacher-list .icon-btn {
+  margin-top: 0;
+}
+
+.teacher-who {
+  font-size: 28px;
+}
+
+.teacher-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  font-size: 15px;
+  color: #3b3355;
+}
+
+.teacher-text small {
+  color: #6a6184;
+}
+
+.teacher-share {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.teacher-share .small-btn {
+  margin-top: 0;
+}
+
+.teacher-import {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .teacher-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .party-ranking li {
+    font-size: 16px;
+  }
+}

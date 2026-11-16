@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Mundo Vivo</title>
+    <meta name="description" content="Juegos de geografía en 3D para toda la familia." />
+    <meta name="theme-color" content="#7fd0f0" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <button id="btn-menu" class="brand" aria-label="Abrir el menú" title="Menú">
+      <span class="brand-burger" aria-hidden="true">☰</span>
+      <span class="brand-icon">🌍</span>
+      <span class="brand-name">Mundo Vivo</span>
+    </button>
+
+    <button id="score" class="score-pill mundo-only" title="Tu progreso" aria-expanded="false" aria-controls="progress-panel">
+      ⭐ <span id="score-value">0</span><span class="pill-sep"></span>🌱 <span id="progress-value">0%</span>
+    </button>
+
+    <section id="progress-panel" class="panel mundo-only" hidden>
+      <button id="progress-close" class="close-btn" aria-label="Cerrar">✕</button>
+      <h3 class="panel-title">🌍 Mundo vivo</h3>
+      <p class="panel-sub" id="progress-summary"></p>
+      <ul class="prog-list" id="progress-list"></ul>
+    </section>
+    <button id="btn-album" class="round-btn album-btn mundo-only" title="Mi álbum" aria-label="Abrir mi álbum">
+      📮<span id="album-badge" class="album-badge" hidden>0</span>
+    </button>
+    <button id="btn-mute" class="round-btn mute-btn" title="Sonido" aria-label="Activar o silenciar el sonido" aria-pressed="false">🔊</button>
+    <button id="btn-home" class="round-btn" title="Volver al inicio" aria-label="Volver al inicio">🏠</button>
+
+    <section id="letter" class="letter mundo-only" aria-live="polite">
+      <div class="letter-head">
+        <div class="avatar" id="letter-avatar"></div>
+        <div class="letter-meta">
+          <div class="letter-from" id="letter-from"></div>
+          <div class="letter-stars" id="letter-stars"></div>
+        </div>
+        <button class="speak-btn" id="btn-speak" aria-label="Leer en voz alta" title="Leer en voz alta">🔊</button>
+        <span class="letter-type" id="letter-type"></span>
+        <button class="speak-btn letter-toggle" id="btn-letter-toggle" aria-label="Plegar o desplegar la carta" aria-expanded="true">▴</button>
+      </div>
+      <p class="letter-text" id="letter-text"></p>
+      <ul class="letter-hints" id="letter-hints"></ul>
+      <button id="btn-hint" class="small-btn">💡 Pedir pista</button>
+    </section>
+
+    <div id="result" class="overlay" role="dialog" aria-modal="true" aria-labelledby="result-title">
+      <div class="result-card">
+        <div class="result-avatar" id="result-avatar"></div>
+        <h2 class="result-title" id="result-title"></h2>
+        <div class="result-stars" id="result-stars"></div>
+        <div class="result-place" id="result-place"></div>
+        <p class="result-thanks" id="result-thanks"></p>
+        <div class="result-postcard" id="result-postcard" hidden>
+          <img id="result-postcard-img" alt="" />
+          <div><span class="result-postcard-label">📮 ¡Postal nueva para tu álbum!</span><b id="result-postcard-title"></b></div>
+        </div>
+        <div class="result-fact-box">
+          <span class="result-fact-label">💡 ¿Sabías que…?</span>
+          <p id="result-fact"></p>
+        </div>
+        <button class="big-btn" id="btn-next">📬 Siguiente carta</button>
+      </div>
+    </div>
+
+    <div id="tooltip" role="status"></div>
+
+    <section id="country-card" class="mundo-only" aria-live="polite">
+      <button id="country-close" class="close-btn" aria-label="Cerrar">✕</button>
+      <div class="country-continent" id="country-continent"></div>
+      <h2 class="country-name" id="country-name"></h2>
+      <button id="btn-fly" class="big-btn">✈️ ¡Volar aquí!</button>
+    </section>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <p id="controls-hint" class="mundo-only">🖐️ Arrastra para girar · 🔍 Rueda o pellizca para acercar · 👆 Toca un país</p>
+
+    <div id="loading">
+      <div class="loading-globe">🌍</div>
+      <p id="loading-text">Preparando el mundo…</p>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,238 @@
+/* =====================================================================
+   Fase 7: pulido y accesibilidad
+   ===================================================================== */
+
+/* Foco visible al navegar con teclado */
+:focus-visible {
+  outline: 3px solid #3d7cc9;
+  outline-offset: 2px;
+}
+
+/* Botón de sonido (abajo a la derecha, en todos los juegos) */
+.mute-btn {
+  top: auto;
+  bottom: 24px;
+  right: 16px;
+  z-index: 2;
+}
+
+/* Ajustes del menú */
+.settings-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.chip {
+  min-height: 40px;
+  padding: 6px 14px;
+  border: 2px solid #ece5d8;
+  border-radius: 999px;
+  background: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: #8d8799;
+  cursor: pointer;
+}
+
+.chip.on {
+  border-color: #8fd36a;
+  background: #eefae6;
+  color: #33602a;
+}
+
+.chip.on::after {
+  content: ' ✓';
+}
+
+/* ---------- Tutorial ---------- */
+.tutorial {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  width: 560px;
+  max-width: calc(100% - 24px);
+  z-index: 6;
+  transition: bottom 0.3s;
+}
+
+.tutorial[hidden] {
+  display: none;
+}
+
+/* Si está la tarjeta del país, el tutorial sube para no taparla */
+#country-card.visible ~ .tutorial {
+  bottom: 210px;
+}
+
+.tut-mascot {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #fff1c9;
+  box-shadow: var(--shadow);
+  font-size: 44px;
+  animation: bounce 1.6s ease-in-out infinite;
+}
+
+.tut-bubble {
+  flex: 1;
+  padding: 14px 18px 12px;
+  background: var(--card);
+  border-radius: 22px 22px 22px 6px;
+  box-shadow: var(--shadow);
+}
+
+.tut-text {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.tut-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.tut-actions .small-btn {
+  margin-top: 0;
+}
+
+.tut-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.tut-dots i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ece5d8;
+}
+
+.tut-dots i.on {
+  background: var(--accent);
+}
+
+.tut-glow {
+  animation: glow 1.2s ease-in-out infinite;
+}
+
+@keyframes glow {
+  50% {
+    box-shadow: 0 0 0 6px rgba(255, 181, 71, 0.55), var(--shadow);
+  }
+}
+
+body.tutorial-on #controls-hint,
+body.tutorial-on .album-btn,
+body.tutorial-on .mute-btn {
+  display: none;
+}
+
+/* ---------- Carta plegable ---------- */
+.letter-toggle {
+  display: none;
+  font-size: 18px;
+  color: var(--ink-soft);
+}
+
+.letter.collapsed .letter-text,
+.letter.collapsed .letter-hints,
+.letter.collapsed #btn-hint {
+  display: none;
+}
+
+/* ---------- Texto grande ---------- */
+body.big-text .letter,
+body.big-text #country-card,
+body.big-text .quiz-panel,
+body.big-text .study-panel,
+body.big-text .screen-card,
+body.big-text .panel,
+body.big-text .result-card,
+body.big-text .tutorial,
+body.big-text #toast,
+body.big-text #tooltip {
+  zoom: 1.18;
+}
+
+/* ---------- Pantallas táctiles: botones más grandes ---------- */
+@media (pointer: coarse) {
+  .small-btn,
+  .st-ghost,
+  .st-next,
+  .link-btn {
+    min-height: 44px;
+  }
+  .close-btn,
+  .speak-btn,
+  .st-icon {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .seg button {
+    min-height: 44px;
+  }
+  .st-opt,
+  .st-ac li {
+    min-height: 48px;
+  }
+}
+
+/* ---------- Móvil ---------- */
+@media (max-width: 600px) {
+  .letter-toggle {
+    display: inline-block;
+  }
+  .letter-type {
+    display: none;
+  }
+  .mute-btn {
+    bottom: 16px;
+  }
+  .tutorial {
+    bottom: 12px;
+  }
+  .tut-mascot {
+    width: 54px;
+    height: 54px;
+    font-size: 32px;
+  }
+  .tut-text {
+    font-size: 16px;
+  }
+  /* La tarjeta del país deja sitio a los botones de las esquinas */
+  #country-card {
+    min-width: 0;
+    width: calc(100% - 152px);
+    padding: 12px 16px 14px;
+  }
+  .country-name {
+    font-size: 22px;
+  }
+  .big-btn {
+    font-size: 17px;
+    padding: 10px 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tut-mascot,
+  .tut-glow {
+    animation: none;
+  }
+}

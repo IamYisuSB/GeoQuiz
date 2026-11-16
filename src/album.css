@@ -1,0 +1,437 @@
+/* =====================================================================
+   Fase 6: álbum (postales, pegatinas y logros)
+   ===================================================================== */
+
+/* Botón del álbum (abajo a la izquierda, solo en Mundo Vivo) */
+.album-btn {
+  top: auto;
+  right: auto;
+  bottom: 24px;
+  left: 16px;
+  z-index: 2;
+}
+
+.album-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #ff6b6b;
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+.album-badge[hidden] {
+  display: none;
+}
+
+/* Postal nueva en la pantalla de resultado */
+.result-postcard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  background: #fff6e0;
+  border-radius: 18px;
+  text-align: left;
+}
+
+.result-postcard[hidden] {
+  display: none;
+}
+
+.result-postcard img {
+  flex: none;
+  width: 92px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #bfe6ff, #e9f6ff);
+  transform: rotate(-3deg);
+  box-shadow: 0 3px 8px rgba(59, 51, 85, 0.18);
+}
+
+.result-postcard-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #c97a17;
+}
+
+/* Pantalla */
+#album-root.screen {
+  position: fixed;
+  inset: 0;
+  z-index: 21;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+  overflow-y: auto;
+  background: rgba(169, 220, 255, 0.45);
+  backdrop-filter: blur(3px);
+}
+
+.album-card {
+  width: 860px;
+}
+
+.album-tabs {
+  display: flex;
+  gap: 6px;
+  margin-top: 18px;
+  padding: 5px;
+  background: #f4efe6;
+  border-radius: 999px;
+}
+
+.album-tabs button {
+  flex: 1;
+  padding: 10px 8px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 600;
+  color: #7a7194;
+  cursor: pointer;
+}
+
+.album-tabs button.on {
+  background: #fff;
+  color: #3b3355;
+  box-shadow: 0 2px 6px rgba(59, 51, 85, 0.12);
+}
+
+.album-tabs small {
+  font-weight: 500;
+  opacity: 0.75;
+}
+
+.album-body {
+  margin-top: 16px;
+}
+
+/* Postales */
+.pc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 14px;
+}
+
+.pc {
+  position: relative;
+  padding: 8px 8px 10px;
+  border: none;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 3px 0 #ece5d8, 0 6px 14px rgba(59, 51, 85, 0.1);
+  font-family: inherit;
+  color: #3b3355;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+button.pc:hover {
+  transform: translateY(-4px) rotate(-1.5deg);
+}
+
+.pc-img {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #a9dcff 0%, #e4f4ff 70%, #fff3e0 100%);
+}
+
+.pc-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pc-title {
+  margin-top: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.pc.locked {
+  background: #f5f2ed;
+  box-shadow: none;
+  color: #b3aca0;
+  cursor: default;
+}
+
+.pc.locked .pc-img {
+  background: #ebe6de;
+}
+
+.pc-lock {
+  font-size: 40px;
+  opacity: 0.55;
+}
+
+.pc-new {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #ff6b6b;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  transform: rotate(8deg);
+}
+
+.pc-back {
+  margin-bottom: 10px;
+}
+
+.pc-detail {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.pc-big {
+  position: relative;
+  padding: 12px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 0 #ece5d8, 0 10px 24px rgba(59, 51, 85, 0.14);
+  transform: rotate(-1.5deg);
+}
+
+.pc-big > img:first-child {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #a9dcff 0%, #e4f4ff 70%, #fff3e0 100%);
+}
+
+.pc-stamp {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 64px;
+  border: 4px solid #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transform: rotate(6deg);
+}
+
+.pc-info h2 {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.1;
+  color: #3b3355;
+}
+
+.pc-place {
+  margin: 6px 0;
+  font-weight: 600;
+  color: #7a7194;
+}
+
+.pc-stars .star {
+  font-size: 26px;
+}
+
+.pc-info .result-fact-box {
+  margin-top: 10px;
+  color: #3b3355;
+}
+
+.pc-from {
+  margin: 12px 0;
+  font-style: italic;
+  color: #7a7194;
+}
+
+/* Pegatinas */
+.album-sub {
+  margin: 14px 0 0;
+  font-size: 21px;
+  color: #3b3355;
+}
+
+.album-sub small {
+  font-size: 14px;
+  font-weight: 500;
+  color: #7a7194;
+}
+
+.album-hint {
+  margin: 2px 0 12px;
+  font-size: 14px;
+  color: #7a7194;
+}
+
+.album-empty {
+  grid-column: 1 / -1;
+  color: #7a7194;
+}
+
+.sticker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: 14px 10px;
+}
+
+.sticker {
+  margin: 0;
+  text-align: center;
+  transform: rotate(var(--r, 0deg));
+}
+
+.sticker img {
+  width: 76px;
+  border: 4px solid #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(59, 51, 85, 0.22);
+}
+
+.sticker figcaption {
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #3b3355;
+}
+
+.friend-emoji {
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  margin: 0 auto;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  background: #ffe9c7;
+  box-shadow: 0 2px 8px rgba(59, 51, 85, 0.22);
+  font-size: 36px;
+}
+
+.sticker.locked .friend-emoji {
+  background: #ebe6de;
+  box-shadow: none;
+  opacity: 0.6;
+}
+
+.sticker.locked figcaption {
+  color: #b3aca0;
+}
+
+/* Logros */
+.ach-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ach {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  background: #f5f2ed;
+  color: #8d8799;
+}
+
+.ach.done {
+  background: #fff6dc;
+  color: #3b3355;
+}
+
+.ach-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 26px;
+}
+
+.ach-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+}
+
+.ach-body b {
+  font-size: 16px;
+}
+
+.ach-body .prog-bar {
+  height: 6px;
+  margin-top: 4px;
+}
+
+.ach-count {
+  flex: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ach.done .ach-count {
+  color: #4fb06a;
+  font-size: 18px;
+}
+
+.menu-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 20px;
+}
+
+.menu-foot .small-btn {
+  margin-top: 0;
+}
+
+@media (max-width: 700px) {
+  .pc-detail {
+    grid-template-columns: 1fr;
+  }
+  .ach-list {
+    grid-template-columns: 1fr;
+  }
+  .album-tabs button {
+    font-size: 14px;
+    padding: 9px 4px;
+  }
+  .pc-grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 10px;
+  }
+  .album-btn {
+    bottom: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button.pc:hover {
+    transform: none;
+  }
+}

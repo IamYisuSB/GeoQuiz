@@ -1,0 +1,20 @@
+{
+  "name": "mundo-vivo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:countries": "node tools/build-countries.mjs",
+    "build:flags": "node tools/copy-flags.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "flag-icons": "^7.6.0",
+    "vite": "^8.3.6"
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "characters": {
+    "abuela_rosa": { "name": "Abuela Rosa", "emoji": "👵" },
+    "capitan_leo": { "name": "Capitán Leo", "emoji": "🧑‍✈️" },
+    "profe_buho": { "name": "Profesora Búho", "emoji": "🦉" },
+    "max_explorador": { "name": "Max el explorador", "emoji": "🧭" },
+    "tita_viajera": { "name": "Tita Viajera", "emoji": "🧳" },
+    "kiko_canguro": { "name": "Kiko el canguro", "emoji": "🦘" },
+    "mei_panda": { "name": "Mei la panda", "emoji": "🐼" },
+    "pipo_pinguino": { "name": "Pipo el pingüino", "emoji": "🐧" },
+    "bruno_oso": { "name": "Bruno el oso polar", "emoji": "🐻‍❄️" },
+    "lulu_lemur": { "name": "Lulú la lémur", "emoji": "🐒" },
+    "kai_kiwi": { "name": "Kai el kiwi", "emoji": "🐦" },
+    "paco_perezoso": { "name": "Paco el perezoso", "emoji": "🦥" },
+    "rugi_leon": { "name": "Rugi el león", "emoji": "🦁" }
+  },
+  "missions": [
+    {
+      "id": "m001", "type": "landmark", "target": "FRA", "character": "abuela_rosa", "difficulty": 1,
+      "text": "¡Quiero ver la torre más famosa de Europa! Es de hierro y altísima.",
+      "hint": "Allí se hacen cruasanes y muchísimos tipos de queso.",
+      "fact": "La Torre Eiffel mide unos 330 metros y se construyó en 1889.",
+      "postcard": "eiffel",
+      "title": "Torre Eiffel"
+    },
+    {
+      "id": "m002", "type": "animal", "target": "AUS", "character": "kiko_canguro", "difficulty": 1,
+      "text": "¡Me he perdido! Soy un canguro y quiero volver a mi casa. ¿Me llevas?",
+      "hint": "Mi país es tan grande que también es una isla enorme, al sur de Asia.",
+      "fact": "Los canguros bebé se llaman joeys y viven en la bolsa de su mamá.",
+      "thanks": "¡Por fin en casa! ¡Gracias, amigo! 🦘",
+      "postcard": "canguro",
+      "title": "Canguro rojo"
+    },
+    {
+      "id": "m003", "type": "landmark", "target": "EGY", "character": "max_explorador", "difficulty": 1,
+      "text": "Quiero explorar las pirámides más famosas del mundo, junto al río Nilo.",
+      "hint": "Está en el norte de África y casi todo es desierto.",
+      "fact": "La Gran Pirámide de Guiza tiene unos 4.500 años.",
+      "postcard": "piramides",
+      "title": "Pirámides de Guiza"
+    },
+    {
+      "id": "m004", "type": "animal", "target": "CHN", "character": "mei_panda", "difficulty": 1,
+      "text": "Soy una panda y tengo hambre de bambú. ¡Llévame a mi país, por favor!",
+      "hint": "En mi país está la muralla más larga del mundo.",
+      "fact": "Los pandas pasan unas 12 horas al día comiendo bambú.",
+      "thanks": "¡Ñam, ñam! ¡Qué rico bambú! Gracias 🐼",
+      "postcard": "panda",
+      "title": "Panda gigante"
+    },
+    {
+      "id": "m005", "type": "country", "target": "BRA", "character": "profe_buho", "difficulty": 1,
+      "text": "Pregunta de clase: ¿cuál es el país más grande de América del Sur? ¡Vuela hasta él!",
+      "hint": "Allí se habla portugués y se celebra un carnaval muy famoso.",
+      "fact": "En Brasil está la mayor parte de la selva del Amazonas.",
+      "postcard": "brasil",
+      "title": "Cristo Redentor"
+    },
+    {
+      "id": "m006", "type": "continent", "continent": "Africa", "character": "rugi_leon", "difficulty": 1,
+      "text": "¡Grrr! Echo de menos la sabana, con cebras y jirafas. Llévame a cualquier país de mi continente.",
+      "hint": "Mi continente está justo al sur de Europa, cruzando el mar Mediterráneo.",
+      "fact": "África tiene 54 países, ¡más que ningún otro continente!",
+      "thanks": "¡Grrr de felicidad! Gracias 🦁",
+      "postcard": "sabana",
+      "title": "León de la sabana"
+    },
+    {
+      "id": "m007", "type": "landmark", "target": "ITA", "character": "tita_viajera", "difficulty": 1,
+      "text": "Quiero ver el Coliseo, donde hace muchísimos años luchaban los gladiadores.",
+      "hint": "Ese país tiene forma de bota.",
+      "fact": "El Coliseo de Roma podía acoger a unas 50.000 personas.",
+      "postcard": "coliseo",
+      "title": "Coliseo de Roma"
+    },
+    {
+      "id": "m008", "type": "animal", "target": "ATA", "character": "pipo_pinguino", "difficulty": 1,
+      "text": "Soy un pingüino emperador y aquí hace demasiado calor. ¡Quiero volver al hielo!",
+      "hint": "Vivo en el lugar más frío del mundo, en el polo sur.",
+      "fact": "El pingüino emperador es el más grande de todos: ¡mide más de 1 metro!",
+      "thanks": "¡Qué fresquito! Gracias 🐧",
+      "postcard": "pinguino",
+      "title": "Pingüino emperador"
+    },
+    {
+      "id": "m009", "type": "landmark", "target": "USA", "character": "capitan_leo", "difficulty": 1,
+      "text": "Hoy quiero sobrevolar la Estatua de la Libertad. ¿Sabes en qué país está?",
+      "hint": "Ese país tiene 50 estados y su bandera tiene muchas estrellas.",
+      "fact": "La Estatua de la Libertad fue un regalo de Francia en 1886.",
+      "postcard": "libertad",
+      "title": "Estatua de la Libertad"
+    },
+    {
+      "id": "m010", "type": "country", "target": "RUS", "character": "profe_buho", "difficulty": 1,
+      "text": "¿Sabes cuál es el país más grande del mundo? ¡Vuela hasta él!",
+      "hint": "Está entre Europa y Asia, y en invierno hace muchísimo frío.",
+      "fact": "Rusia es tan grande que tiene 11 horarios distintos.",
+      "postcard": "rusia",
+      "title": "Catedral de San Basilio"
+    },
+    {
+      "id": "m011", "type": "continent", "continent": "South America", "character": "max_explorador", "difficulty": 1,
+      "text": "¡Quiero explorar la selva del Amazonas! Llévame a cualquier país de su continente.",
+      "hint": "Es el continente donde están Brasil, Argentina y Perú.",
+      "fact": "El Amazonas es el río que lleva más agua de todo el planeta.",
+      "postcard": "amazonas",
+      "title": "Tucán del Amazonas"
+    },
+    {
+      "id": "m012", "type": "continent", "continent": "North America", "character": "tita_viajera", "difficulty": 1,
+      "text": "Quiero ir al continente donde están Canadá, Estados Unidos y México.",
+      "hint": "Está al otro lado del océano Atlántico, mirando desde Europa.",
+      "fact": "En América del Norte está el lago Superior, uno de los lagos más grandes del mundo.",
+      "postcard": "norteamerica",
+      "title": "Tótem"
+    },
+    {
+      "id": "m013", "type": "continent", "continent": "Oceania", "character": "abuela_rosa", "difficulty": 1,
+      "text": "Me han dicho que hay un continente con miles de islas y playas preciosas. ¡Llévame!",
+      "hint": "Es el continente de Australia y Nueva Zelanda.",
+      "fact": "Oceanía es el continente más pequeño y tiene más de 10.000 islas.",
+      "postcard": "oceania",
+      "title": "Isla del Pacífico"
+    },
+    {
+      "id": "m014", "type": "landmark", "target": "IND", "character": "abuela_rosa", "difficulty": 2,
+      "text": "Sueño con ver el Taj Mahal, un palacio blanco precioso.",
+      "hint": "Es el país con más habitantes del mundo.",
+      "fact": "El Taj Mahal está hecho de mármol blanco y se terminó hace casi 400 años.",
+      "postcard": "tajmahal",
+      "title": "Taj Mahal"
+    },
+    {
+      "id": "m015", "type": "landmark", "target": "PER", "character": "max_explorador", "difficulty": 2,
+      "text": "Quiero subir a Machu Picchu, la ciudad de los incas en lo alto de las montañas.",
+      "hint": "Está en los Andes, junto al océano Pacífico, al lado de Chile y Brasil.",
+      "fact": "Machu Picchu fue construida por los incas a unos 2.400 metros de altura.",
+      "postcard": "machupicchu",
+      "title": "Machu Picchu"
+    },
+    {
+      "id": "m016", "type": "capital", "target": "JPN", "character": "capitan_leo", "difficulty": 2,
+      "text": "¡Siguiente parada: Tokio! ¿Sabes en qué país está?",
+      "hint": "Es un país formado por islas, en el este de Asia.",
+      "fact": "Tokio es una de las ciudades con más habitantes del mundo.",
+      "postcard": "tokio",
+      "title": "Torii y monte Fuji"
+    },
+    {
+      "id": "m017", "type": "animal", "target": "CAN", "character": "bruno_oso", "difficulty": 2,
+      "text": "Soy un oso polar y vivo en el norte de América, junto al océano Ártico. ¿Me llevas?",
+      "hint": "Mi país es el segundo más grande del mundo y su bandera tiene una hoja de arce.",
+      "fact": "En Canadá viven unos dos tercios de todos los osos polares del mundo.",
+      "thanks": "¡Brrr, qué gustito! Gracias 🐻‍❄️",
+      "postcard": "osopolar",
+      "title": "Oso polar"
+    },
+    {
+      "id": "m018", "type": "capital", "target": "ARG", "character": "tita_viajera", "difficulty": 2,
+      "text": "Quiero bailar tango en Buenos Aires. ¿Me llevas a su país?",
+      "hint": "Está en el sur de América del Sur, al lado de Chile.",
+      "fact": "En Argentina está el Aconcagua, la montaña más alta de toda América.",
+      "postcard": "buenosaires",
+      "title": "Obelisco de Buenos Aires"
+    },
+    {
+      "id": "m019", "type": "landmark", "target": "MEX", "character": "max_explorador", "difficulty": 2,
+      "text": "Quiero ver Chichén Itzá, una gran pirámide de los mayas.",
+      "hint": "Allí se comen tacos y se habla español. Está justo al sur de Estados Unidos.",
+      "fact": "Chichén Itzá fue una gran ciudad maya hace más de 1.000 años.",
+      "postcard": "chichenitza",
+      "title": "Chichén Itzá"
+    },
+    {
+      "id": "m020", "type": "landmark", "target": "GBR", "character": "abuela_rosa", "difficulty": 2,
+      "text": "Quiero oír las campanadas del Big Ben, el reloj más famoso de Londres.",
+      "hint": "Es un país en unas islas al noroeste de Europa.",
+      "fact": "El Big Ben es en realidad el nombre de la gran campana del reloj, no de la torre.",
+      "postcard": "bigben",
+      "title": "Big Ben"
+    },
+    {
+      "id": "m021", "type": "landmark", "target": "GRC", "character": "profe_buho", "difficulty": 2,
+      "text": "Vamos a visitar el Partenón, un templo antiguo en lo alto de una colina de Atenas.",
+      "hint": "En ese país nacieron los Juegos Olímpicos.",
+      "fact": "El Partenón se construyó hace unos 2.400 años.",
+      "postcard": "partenon",
+      "title": "Partenón"
+    },
+    {
+      "id": "m022", "type": "capital", "target": "DEU", "character": "capitan_leo", "difficulty": 2,
+      "text": "Tengo que aterrizar en Berlín. ¿Sabes de qué país es la capital?",
+      "hint": "Está en el centro de Europa y su bandera es negra, roja y amarilla.",
+      "fact": "En Berlín hubo un muro que dividió la ciudad en dos hasta 1989.",
+      "postcard": "berlin",
+      "title": "Puerta de Brandeburgo"
+    },
+    {
+      "id": "m023", "type": "continent", "continent": "Asia", "character": "profe_buho", "difficulty": 2,
+      "text": "¿Cuál es el continente más grande del mundo? ¡Aterriza en cualquier país de ese continente!",
+      "hint": "En ese continente están China, India y Japón.",
+      "fact": "En Asia vive más de la mitad de todas las personas del mundo.",
+      "postcard": "asia",
+      "title": "Pagoda"
+    },
+    {
+      "id": "m024", "type": "animal", "target": "MDG", "character": "lulu_lemur", "difficulty": 3,
+      "text": "Soy una lémur y en libertad solo vivimos en una gran isla de África. ¡Llévame!",
+      "hint": "Es una isla enorme al este de África, en el océano Índico.",
+      "fact": "La mayoría de los animales de Madagascar no viven en ningún otro lugar del mundo.",
+      "thanks": "¡Hogar, dulce hogar! Gracias 🐒",
+      "postcard": "lemur",
+      "title": "Lémur de cola anillada"
+    },
+    {
+      "id": "m025", "type": "animal", "target": "NZL", "character": "kai_kiwi", "difficulty": 3,
+      "text": "Soy un pájaro kiwi y no sé volar. ¿Me llevas a mi país, formado por dos grandes islas?",
+      "hint": "Está en Oceanía, al sureste de Australia.",
+      "fact": "El kiwi es el símbolo de Nueva Zelanda, ¡y por eso a sus habitantes los llaman kiwis!",
+      "thanks": "¡Gracias por el vuelo! Yo solo no podía 🐦",
+      "postcard": "kiwi",
+      "title": "Kiwi"
+    },
+    {
+      "id": "m026", "type": "landmark", "target": "CHL", "character": "max_explorador", "difficulty": 3,
+      "text": "Quiero ver los moáis, las estatuas gigantes de piedra de la Isla de Pascua.",
+      "hint": "La isla pertenece a un país muy largo y estrecho de América del Sur.",
+      "fact": "En la Isla de Pascua hay casi 1.000 moáis.",
+      "postcard": "moais",
+      "title": "Moáis de la Isla de Pascua"
+    },
+    {
+      "id": "m027", "type": "landmark", "target": "NOR", "character": "tita_viajera", "difficulty": 3,
+      "text": "Quiero ver fiordos y auroras boreales en el norte de Europa.",
+      "hint": "Está al lado de Suecia y tiene una costa larguísima.",
+      "fact": "En el norte de Noruega, en verano, el sol no se pone durante semanas.",
+      "postcard": "fiordos",
+      "title": "Cabaña de los fiordos"
+    },
+    {
+      "id": "m028", "type": "capital", "target": "KOR", "character": "capitan_leo", "difficulty": 3,
+      "text": "Mi próximo vuelo va a Seúl. ¿Sabes de qué país es la capital?",
+      "hint": "Está en una península entre China y Japón.",
+      "fact": "Corea del Sur es famosa por su tecnología y por su música, el K-pop.",
+      "postcard": "seul",
+      "title": "Pagoda de Seúl"
+    },
+    {
+      "id": "m029", "type": "country", "target": "ISL", "character": "profe_buho", "difficulty": 3,
+      "text": "Busca una isla de volcanes y glaciares entre Europa y América.",
+      "hint": "Está al noroeste de Europa, cerca de Groenlandia.",
+      "fact": "En Islandia hay géiseres que lanzan chorros de agua caliente al aire.",
+      "postcard": "islandia",
+      "title": "Géiser"
+    },
+    {
+      "id": "m030", "type": "animal", "target": "CRI", "character": "paco_perezoso", "difficulty": 3,
+      "text": "Soy un perezoso y me he quedado dormido lejos de casa. Vivo en un pequeño país de América Central…",
+      "hint": "Mi país está entre Nicaragua y Panamá.",
+      "fact": "Los perezosos solo bajan de los árboles más o menos una vez por semana.",
+      "thanks": "Graaaacias… zzz 🦥",
+      "postcard": "perezoso",
+      "title": "Perezoso"
+    },
+    {
+      "id": "m031", "type": "landmark", "target": "TUR", "character": "abuela_rosa", "difficulty": 3,
+      "text": "Quiero volar en globo sobre las chimeneas de hadas de Capadocia.",
+      "hint": "Ese país está entre Europa y Asia, junto al mar Negro.",
+      "fact": "Turquía está en dos continentes a la vez: Europa y Asia.",
+      "postcard": "capadocia",
+      "title": "Globos de Capadocia"
+    },
+    {
+      "id": "m032", "type": "animal", "target": "IND", "character": "rugi_leon", "difficulty": 3,
+      "text": "Mi primo el tigre de Bengala se ha perdido. Vive en el país con más habitantes del mundo.",
+      "hint": "Está en el sur de Asia, con forma de triángulo hacia el océano.",
+      "fact": "El tigre de Bengala es el animal nacional de la India.",
+      "thanks": "¡Mi primo te da las gracias! 🐯",
+      "postcard": "tigre",
+      "title": "Tigre de Bengala"
+    }
+  ]
+}
