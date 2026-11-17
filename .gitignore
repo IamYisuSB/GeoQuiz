@@ -1,3 +1,6 @@
 node_modules
 dist
+
+# Notas de trabajo (solo en local)
+CLAUDE.md
 ROADMAP.md
