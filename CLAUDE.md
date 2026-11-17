@@ -30,7 +30,8 @@ src/
   modes.css            # estilos del menú, jugadores, Quiz y Modo Estudio (temas study / study-dark)
   album.css            # estilos del álbum (postales, pegatinas, logros)
   polish.css           # tutorial, ajustes, carta plegable, texto grande, táctil y foco de teclado
-  games.css            # estilos de los minijuegos (Rescate, Mensajero, Detective)
+  games.css            # estilos de los minijuegos, desafío diario, En familia y modo profesor
+  mobile.css           # ajustes para móvil (≤600 px). Se importa el último: tiene prioridad
   core/
     Game.js            # núcleo: planeta, cámaras, avión, entrada, bucle, jugadores y setMode()
     renderer.js        # WebGLRenderer, escena, luces, resize
@@ -40,6 +41,8 @@ src/
     save.js            # cargar/guardar la partida de cada jugador
     achievements.js    # logros: evaluateAchievements(save, ctx) y unlockNew() (sin DOM)
     settings.js        # ajustes del dispositivo: muted, sfx, music, bigText, voice
+    custom.js          # cartas del modo profesor: crear, validar, exportar/importar, mezclar con las del juego
+    pwa.js             # registro del service worker (solo en producción) y botón «Instalar la app»
   globe/
     Globe.js           # esfera del océano + capa de países
     countries.js       # carga GeoJSON → meshes/texturas por país
@@ -69,6 +72,7 @@ src/
     album.js           # 📮 álbum: postales, pegatinas (banderas y amigos) y logros
     thumbs.js          # miniaturas 3D de las postales (renderer pequeño → data URL, con caché)
     tutorial.js        # tutorial de Mundo Vivo guiado por Coco 🦜
+    teacher.js         # 🧑‍🏫 pantalla del modo profesor
   audio/
     sound.js           # efectos y música generados con Web Audio (sin archivos), enganchados a los eventos
   modes/               # cada juego es un módulo con start()/stop()
@@ -78,6 +82,9 @@ src/
     animalRescue.js    # 🐾 Rescate de Animales: llevar cada animal a un país donde vive (mapa de biomas)
     courier.js         # 📦 Mensajero del Mundo: entregas contrarreloj, rachas, monedas y mejoras del avión
     detective.js       # 🔍 Detective Geográfico: seguir a Zigzag el mapache con pistas de testigos
+    daily.js           # 📅 Desafío diario: 7 preguntas con semilla por fecha, un intento, racha
+    party.js           # 🎉 En familia: 2–4 jugadores por turnos en el mismo dispositivo
+    runner.js          # «preguntador» reutilizable (pregunta → respuesta → solución) para Diario y En familia
     shared.js          # utilidades de los minijuegos: panel, estrellas, fila «país elegido + volar», estadísticas
   learn/               # motor compartido por Quiz y Estudio (sin DOM)
     questions.js       # mazos (locate, identify, capital, flag), preguntas, distractores, área de toque
@@ -95,6 +102,9 @@ tools/
   copy-flags.mjs       # copia las banderas SVG necesarias a public/flags/
 public/
   flags/               # 175 banderas SVG (flag-icons, licencia MIT)
+  manifest.webmanifest # app instalable (PWA)
+  icon.svg · icon-192.png · icon-512.png  # iconos de la app
+vite.config.js         # base relativa + plugin que genera dist/sw.js con la lista real de archivos
 ```
 
 ## Cómo funciona
@@ -241,6 +251,38 @@ Los módulos se comunican por eventos y no se importan entre sí cuando no es ne
   - Los vecinos salen de `neighborsOf` (`globe/neighbors.js`) y se filtran al mismo continente, para evitar casos como Francia–Brasil por la Guayana.
 - Para añadir animales o países con pistas basta con editar los JSON. Hay que comprobar que los ISO existen en el mapa.
 
+### Fase 9: desafío diario, En familia, modo profesor y app instalable
+- 📅 Desafío diario (`modes/daily.js`):
+  - Son 7 preguntas que salen de `rng('diario:' + fecha + ':' + pool)`, así que todos los jugadores del mismo nivel tienen las mismas ese día.
+  - Hay un solo intento al día. Se guarda en `save.daily = { date, marks, streak, bestStreak }`. La racha sigue si el último desafío fue ayer.
+  - "Copiar mi resultado" copia al portapapeles unos cuadraditos 🟩🟥, sin revelar las respuestas.
+- 🎉 En familia (`modes/party.js`):
+  - De 2 a 4 jugadores, que se proponen a partir de los jugadores del dispositivo. Se elige la categoría, el nivel y el número de preguntas por jugador.
+  - Los turnos se alternan con una pantalla de "Turno de X" en medio, para pasarse el móvil.
+  - No guarda nada: es una partida suelta.
+- `modes/runner.js`: dibuja una pregunta de `learn/questions.js`, recoge la respuesta (botones o `pick(hit)` del mapa), enseña la solución y resuelve una promesa con true o false. Para reutilizarlo en otro modo: `const ok = await runner.ask(slot, pregunta)`.
+- 🧑‍🏫 Modo profesor (`core/custom.js` + `ui/teacher.js`):
+  - Las cartas propias son del **dispositivo** (`mundovivo.custom.v1`), no de un jugador. Siempre son de tipo `country` con un país objetivo.
+  - `mergeMissions` las suma a las del juego, o las usa solas si se marca "Jugar solo con mis cartas".
+  - Se exportan e importan como JSON (`format: 'mundovivo-cartas'`). **Al importar, cada carta se valida otra vez**, porque el archivo viene de fuera: país existente, texto con mínimo y máximo, personaje válido y dificultad entre 1 y 3. Los textos se muestran siempre escapados.
+- 📲 App instalable y sin conexión:
+  - `vite.config.js` genera `dist/sw.js` al compilar, con la lista de los 183 archivos del build y un nombre de caché nuevo en cada build (así se actualiza sola).
+  - Sirve primero de la caché, con `ignoreVary: true`: algunos servidores mandan `Vary: Origin` y sin esto los módulos no coincidían. Las fuentes de Google se guardan aparte.
+  - El service worker solo se registra en producción (`import.meta.env.PROD`). Para probarlo: `npm run build && npm run preview`.
+  - El botón "📲 Instalar la app" del menú aparece cuando el navegador lanza `beforeinstallprompt`.
+- 🌐 Varios idiomas: **no está hecho**. Supone sacar todos los textos de la interfaz y de los JSON de datos a archivos por idioma (`src/i18n/`).
+- Publicación: con `base: './'` el build funciona en cualquier carpeta. Ahora está en Vercel.
+
+### Móvil
+- `src/mobile.css` (≤600 px) concentra los ajustes del móvil:
+  - Cabeceras sin icono, juegos y categorías del Quiz en 2 columnas, y la carta con altura máxima y desplazamiento propio.
+  - Ayuda de controles por encima de los botones, tienda en dos filas y sugerencias del Estudio dentro del panel.
+- `.overlay` usa `grid-template-columns: minmax(0, 1fr)`. Con una columna `auto`, una tarjeta de ancho fijo se salía de la pantalla.
+- El viewport lleva `interactive-widget=resizes-content`, para que los paneles de abajo suban con el teclado.
+- Revisión automática: un script por CDP emula un móvil de 360×780 con pantalla táctil, recorre unas 30 pantallas, saca capturas y avisa de los elementos que se salen por los lados.
+  - La carta de Mundo Vivo da un falso aviso mientras entra con su animación.
+  - Las capturas normales con `--window-size` no bajan de unos 500 px de ancho, así que no sirven para el móvil.
+
 ### Álbum y logros
 - `game.album.show(tab)` abre el álbum. Se llega desde el botón 📮 (abajo a la izquierda, solo en Mundo Vivo) y desde el menú.
 - Postales:
@@ -250,7 +292,7 @@ Los módulos se comunican por eventos y no se importan entre sí cuando no es ne
   - La pantalla de resultado enseña la postal recién ganada.
 - Pegatinas: las banderas de los países con `save.alive` y los personajes de las misiones completadas.
 - Logros (`core/achievements.js`):
-  - Son 20, calculados siempre a partir de la partida. `save.achievements = { id: fecha }` solo sirve para saber cuáles son nuevos.
+  - Son 21, calculados siempre a partir de la partida. `save.achievements = { id: fecha }` solo sirve para saber cuáles son nuevos.
   - `game.checkAchievements()` avisa con un toast. Se llama al cerrar el resultado de una misión, al acabar un Quiz y al terminar una sesión de Estudio.
   - Al cargar un jugador, los logros que ya tenía se anotan sin avisar.
   - "Todas las cartas" y "Amigo de los animales" cuentan solo las misiones que puede jugar el perfil.
@@ -332,6 +374,7 @@ Los módulos se comunican por eventos y no se importan entre sí cuando no es ne
 - [x] Fase 6: álbum (32 postales con miniatura 3D, pegatinas de banderas y amigos, 17 logros con aviso)
 - [x] Fase 7: pulido (efectos y música por código, ajustes, tutorial con mascota, móvil, texto grande, voz opcional, resolución adaptativa)
 - [x] Fase 8: minijuegos (🐾 Rescate de Animales, 📦 Mensajero del Mundo con mejoras, 🔍 Detective Geográfico) y 3 logros nuevos
-- [ ] Fase 9: ideas futuras: idiomas, PWA sin conexión, multijugador local, desafío diario, modo profesor (siguiente paso)
+- [x] Fase 9: 📅 desafío diario, 🎉 En familia, 🧑‍🏫 modo profesor y 📲 app instalable sin conexión (falta: varios idiomas)
+- [x] Revisión completa del móvil (360 px)
 
 > Actualiza esta sección y las casillas de `ROADMAP.md` al completar cada tarea.

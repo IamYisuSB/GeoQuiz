@@ -156,11 +156,11 @@ Se juegan sobre el mismo planeta, reutilizan su motor y se eligen en el menú pr
 - [x] **🔍 Detective Geográfico**: seguir a un ladrón simpático deduciendo pistas (bandera, idioma, comida, clima)
 
 ### Fase 9 — Ideas futuras 🚀
-- [ ] Varios idiomas (español, inglés, ...)
-- [ ] PWA instalable y jugable sin conexión
-- [ ] Multijugador local por turnos (para jugar en familia)
-- [ ] Desafío diario
-- [ ] Modo profesor: crear misiones propias
+- [ ] Varios idiomas (español, inglés, ...) ⏳ pendiente: hay que extraer todos los textos
+- [x] PWA instalable y jugable sin conexión
+- [x] Multijugador local por turnos (para jugar en familia)
+- [x] Desafío diario
+- [x] Modo profesor: crear misiones propias (con exportar e importar)
 
 ---
 

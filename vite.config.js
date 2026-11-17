@@ -61,7 +61,9 @@ self.addEventListener('fetch', (e) => {
 
   // Archivos del juego: primero la caché; si no está, la red; y sin red, la página principal.
   e.respondWith(
-    caches.match(req, { ignoreSearch: req.mode === 'navigate' }).then(
+    // ignoreVary: algunos servidores responden con "Vary: Origin" y los scripts de tipo módulo
+    // llevan cabecera Origin; sin esto la copia guardada no coincidiría y sin red no cargaría nada.
+    caches.match(req, { ignoreSearch: req.mode === 'navigate', ignoreVary: true }).then(
       (hit) => hit || fetch(req).catch(() => (req.mode === 'navigate' ? caches.match('./') : Response.error()))
     )
   );

@@ -1,0 +1,175 @@
+/* =====================================================================
+   Ajustes para móvil (revisados a 360 px de ancho).
+   Se carga el último, así que tiene prioridad sobre el resto de estilos.
+   ===================================================================== */
+
+@media (max-width: 600px) {
+  /* ---------- Cabeceras de las pantallas (menú, álbum, profesor, jugadores) ---------- */
+  .menu-logo {
+    display: none;
+  }
+  .menu-head {
+    padding-right: 52px;
+  }
+  .menu-title h1 {
+    font-size: 24px;
+  }
+  .menu-title p {
+    font-size: 14px;
+  }
+  #menu-root.screen,
+  #album-root.screen,
+  #teacher-root.screen {
+    padding: 16px 12px;
+  }
+  .screen-card {
+    padding: 18px 16px;
+  }
+
+  /* ---------- Menú: los juegos en dos columnas y más compactos ---------- */
+  .games-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .game-card {
+    padding: 12px 12px 10px;
+    border-radius: 18px;
+  }
+  .game-icon {
+    font-size: 30px;
+  }
+  .game-name {
+    font-size: 16px;
+    line-height: 1.15;
+  }
+  .game-desc {
+    font-size: 12px;
+  }
+  .game-meta {
+    font-size: 11px;
+  }
+  .badge {
+    display: block;
+    width: fit-content;
+    margin: 3px 0 0;
+  }
+  .profile-chip {
+    padding: 8px 12px;
+  }
+  .chip-text small {
+    font-size: 13px;
+  }
+  .chip {
+    min-height: 36px;
+    padding: 4px 11px;
+    font-size: 14px;
+  }
+
+  /* ---------- Mundo Vivo ---------- */
+  /* La ayuda de controles sube por encima de los botones de las esquinas. */
+  #controls-hint {
+    bottom: 92px;
+    font-size: 12px;
+    padding: 8px 14px;
+  }
+  /* La carta no crece sin límite: si hay muchas pistas, se desplaza por dentro. */
+  .letter {
+    max-height: 46vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .country-continent {
+    font-size: 12px;
+    letter-spacing: 0.04em;
+  }
+
+  /* ---------- Quiz: categorías en dos columnas ---------- */
+  .quiz-cats {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .quiz-cat {
+    padding: 10px 6px 9px;
+    border-radius: 16px;
+  }
+  .quiz-cat:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+  .quiz-cat-icon {
+    font-size: 28px;
+  }
+  .quiz-cat-label {
+    font-size: 16px;
+  }
+  .quiz-cat-desc {
+    display: none;
+  }
+  .quiz-panel {
+    padding: 14px 16px 14px;
+  }
+  .quiz-feedback {
+    min-height: 0;
+  }
+
+  /* ---------- Modo Estudio ---------- */
+  .study-panel {
+    max-height: 62vh;
+    padding: 14px 16px;
+  }
+  .st-prompt {
+    font-size: 18px;
+  }
+  .st-flag {
+    max-width: 120px;
+    margin: 8px 0 2px;
+  }
+  .st-opt {
+    padding: 8px 12px;
+  }
+  .st-question {
+    margin-top: 12px;
+  }
+  .st-options {
+    margin-top: 10px;
+    gap: 6px;
+  }
+  /* Las sugerencias van dentro del panel, bajo el campo (no flotando encima de la pregunta).
+     El panel sube con el teclado gracias a interactive-widget=resizes-content (index.html). */
+  .st-ac {
+    position: static;
+    margin-top: 4px;
+    max-height: 168px;
+    overflow-y: auto;
+    box-shadow: none;
+  }
+
+  /* ---------- Mensajero: la tienda en dos filas por mejora ---------- */
+  .shop-item {
+    flex-wrap: wrap;
+    gap: 6px 10px;
+  }
+  .shop-text {
+    flex: 1 1 calc(100% - 50px);
+  }
+  .shop-item .small-btn,
+  .shop-max {
+    margin-left: auto;
+  }
+
+  /* ---------- Álbum: pegatinas más pequeñas (tres por fila) ---------- */
+  .sticker-grid {
+    grid-template-columns: repeat(auto-fill, minmax(78px, 1fr));
+    gap: 12px 6px;
+  }
+  .sticker img {
+    width: 62px;
+  }
+  .friend-emoji {
+    width: 56px;
+    height: 56px;
+    font-size: 30px;
+  }
+  .album-tabs button {
+    font-size: 13px;
+  }
+}

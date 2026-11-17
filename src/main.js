@@ -3,6 +3,7 @@ import './modes.css';
 import './album.css';
 import './polish.css';
 import './games.css';
+import './mobile.css'; // el último: ajustes para móvil
 import { Game } from './core/Game.js';
 import { initPwa } from './core/pwa.js';
 
